@@ -1,20 +1,12 @@
 events = {
     "events": [
-        {
-            "title":"Honoring Dolores Huerta",
-            "body": 'Join Centro del Pueblo at "Community, Unity, and Rights"--Celebrating Culture, Community, and the Fight for Migrant workers rights. We will get a last look (for now) at the exhibit of photographs of Migrant workers by David Bacon, create an alter to honor Dolores, and share food, music, and theater. Saturday Nov. 14, 4-7 pm, Centro Community Center 3008 Broadway Eureka.'
+       {
+            "title": "Celebrate 20 years with Queer Humboldt",
+            "body": 'Queer Humboldt is celebrating 20 years of serving our local queer community with a party at The Eagle House in Eureka on Saturday Dec. 5, 6-10 pm.  DJ Anya, Drag from Tucker Noir, Komboujia, and others, community connections, catering from Los Giles and Nou Nous, and more. <a href="https://www.queerhumboldt.org">queerhumboldtt.org</a>.'
         },
         {
-            "title": '"MILK" at the Goat',
-            "body": "Learn (or relearn) your LGBTQ history with Queer Humboldt. They're sponsoring a free showing of MILK, the 2008 biographical film featuring Sean Penn as Harvey Milk. Friday Nov. 6 5-8 pm at Richard's Goat, 401 I st Arcata.  16+ or with a legal guardian."
-        },
-        {
-            "title": "I Blame the Moon",
-            "body": 'In this short piece, part of the Exit fringe festival at the Exit in Arcata, Alisha Solan takes on the challenge of rediscovering love and desire after the loss of her longtime partner and wife. It will be shown on Nov. 12 & 21, 6pm and Nov. 14 2pm.  Other interesting shows in the festival include <i>Take, Take, Take</i> and <i>What Daddy is doing</i>. <a href="https://www.theexit.org">www.theexit.org</a>.'
-        },
-        {
-            "title":"Trans Remembrance, Resiliance, and Resistance",
-            "body": 'In Del Norte, DNATL pride and others are hosting a Transgender Service of Remembrance and Resilience in Nov. 20 at 6 pm in St. Pauls Episcopal Church, Crescent City. <a href="https://www.dnlgbtq.org/tdor">www.dnlgbtq.org</a> Here around Wigi the Eureka Sisters are organizing a Transgender Week of Resistance, centered around a ritual on the Arcata Plaza on Friday November 20, 6pm.  Details soon at <a href="https://www.eurekasisters.org">www.eurekasisters.org</a>.'
+            "title":"The Welcome Table",
+            "body": 'As climate change forces people all over the planet to move, we search for new homes and new ways to connect with each other. Join 350 Humboldt, Centro del Pueblo, and many other local orgainzations in viewing "The Welcome Table", <a href="https://www.thewelcometablefilm.com">thewelcometablefilm.com</a>, followed by dinner and discussion.  Saturday Dec. 5, 3 pm, Arcata Presbyterian Church.  Bring food to share if you can.'
         },
         {
               "title": "Celebrate and Keep Resisting",
