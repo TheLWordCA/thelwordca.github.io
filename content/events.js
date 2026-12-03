@@ -1,6 +1,10 @@
 events = {
     "events": [
-       {
+        {
+            "title": "Queer films at the Summitt",
+            "body": 'The Summitt holiday film series starts with a lesbian classic, <i> Last Call at Mauds</i>, Dec. 4 at 7:30, and continues with four more lesbain films before ending with <i>The Nightmare before Christmas</i> <a href="https://www.thesummittsportsbook.com/events-2-1">thesummittsportsbook.com/events-2-1</a>,'
+        },
+        {
             "title": "Celebrate 20 years with Queer Humboldt",
             "body": 'Queer Humboldt is celebrating 20 years of serving our local queer community with a party at The Eagle House in Eureka on Saturday Dec. 5, 6-10 pm.  DJ Anya, Drag from Tucker Noir, Komboujia, and others, community connections, catering from Los Giles and Nou Nous, and more. <a href="https://www.queerhumboldt.org">queerhumboldt.org</a>.'
         },
