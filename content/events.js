@@ -2,15 +2,11 @@ events = {
     "events": [
         {
             "title": "Queer films at the Summitt",
-            "body": 'The Summitt holiday film series starts with a lesbian classic, <i> Last Call at Mauds</i>, Dec. 4 at 7:30, and continues with four more lesbain films before ending with <i>The Nightmare before Christmas</i> <a href="https://www.thesummittsportsbook.com/events-2-1">thesummittsportsbook.com/events-2-1</a>,'
+            "body": 'The Summitt holiday film series starts with a lesbian classic, <i> Last Call at Mauds</i>, Dec. 4 at 7:30, and continues with four more lesbain films before ending with <i>The Nightmare before Christmas</i> <a href="https://www.thesummittsportsbook.com/events-2-1">thesummittsportsbook.com/events-2-1</a>.'
         },
         {
-            "title": "Celebrate 20 years with Queer Humboldt",
-            "body": 'Queer Humboldt is celebrating 20 years of serving our local queer community with a party at The Eagle House in Eureka on Saturday Dec. 5, 6-10 pm.  DJ Anya, Drag from Tucker Noir, Komboujia, and others, community connections, catering from Los Giles and Nou Nous, and more. <a href="https://www.queerhumboldt.org">queerhumboldt.org</a>.'
-        },
-        {
-            "title":"The Welcome Table",
-            "body": 'As climate change forces people all over the planet to move, we search for new homes and new ways to connect with each other. Join 350 Humboldt, Centro del Pueblo, and many other local orgainzations in viewing "The Welcome Table", <a href="https://www.thewelcometablefilm.com">thewelcometablefilm.com</a>, followed by dinner and discussion.  Saturday Dec. 5, 3 pm, Arcata Presbyterian Church.  Bring food to share if you can.'
+            "title": "The River Remembers",
+            "body": 'Friends of the Eel will be showing "The River Remebers" at Humbrews in Arcata on Monday Dec. 14. Just released this year, “The River Remembers” is a powerful documentary following Indigenous leaders on the Elwha and Klamath Rivers as they lead the two largest dam removals in U.S. history. There will be speakers from the Klamath and Eel rivers will talk about progress on those watersheds. $5 donation suggested.  See <a href="https://eelriver.org/2026/12/11/join-friends-of-the-eel-river-for-a-screening-of-the-river-remembers/">eelriver.org</a> for more details.'
         },
         {
             "title": "<i>Second Nature</i> with QH",
