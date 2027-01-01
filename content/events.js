@@ -1,8 +1,8 @@
 events = {
     "events": [
         {
-            "title": "The River Remembers",
-            "body": 'Friends of the Eel will be showing "The River Remebers" at Humbrews in Arcata on Monday Dec. 14. Just released this year, “The River Remembers” is a powerful documentary following Indigenous leaders on the Elwha and Klamath Rivers as they lead the two largest dam removals in U.S. history. There will be speakers from the Klamath and Eel rivers will talk about progress on those watersheds. $5 donation suggested.  See <a href="https://eelriver.org/2026/12/11/join-friends-of-the-eel-river-for-a-screening-of-the-river-remembers/">eelriver.org</a> for more details.'
+            "title": "Supporting Trans Youth",
+            "body": 'Join Nico Lang, author of American Teenager: How Trans Kids Are Surviving Hate and Finding Joy in a Turbulent Era for a critical discussion of how to be an ally with trans kids.  The book is based on interviews with 8 trans teens and their families.  Book signing to follow. January 4, 6:30 pm at the Humboldt Unitarian Universalist Fellowship in Bayside. Sign up <a href="https://www.eventbrite.com/e/how-to-support-trans-youth-a-conversation-w-nico-lang-of-queer-news-daily-tickets-2007613061711">here</a> or just show up.'
         },
         {
               "title": "No War on Cuba, or Anywhere",
