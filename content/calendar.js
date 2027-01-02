@@ -28,6 +28,4 @@ calendar = [
 'Jan 28 - 5-7 pm Out for Business, Phatsy Klines, 129 2nd, Eureka',
 "Jan 29 - Big Mood Queer dance party, 9 pm, Richard's Goat, Arcata",
 'Feb. 4- Black Liberation Month kickoff 5-8 pm Gutswurrak SAC rm 225, Cal Poly Humboldt'
-]
-
 ];
